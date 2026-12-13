@@ -34,5 +34,7 @@ Project Name: DataSentry
 Project Type: Data Structures and Algorithms Semester Project
 Team Members:
 Hania Atiq
+
 Maryam Ejaz Malik
+
 Hifsa Eman
